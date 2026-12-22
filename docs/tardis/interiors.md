@@ -31,18 +31,19 @@ Example interior JSON file:
     "conditions": {}
 }
 ```
-| Property              | Type                                                  | Description                                                                                       | Default               | Required |
-| --------              | ----                                                  | -----------                                                                                       | -------               | -------- |
-| `schematic`            | [Resource Location]                                   | The location of this [interior's schematic](#interior-schematic).                                                           | N/A          | ✅       |
-| `preview_image`            | [Resource Location]                                   | The location of the preview image.                                                           | "dalekmod:textures/gui/interior_selection/missing.png"       | ❌       |
-| `recipe`                | [Interior Recipe](#interior-recipe) | The list of blocks needed to build this interior.                                | N/A                   | ✅       |
-| `offset`                | Integer list | Amount of blocks to shift the interior placement. Used for aligning the interior with corridors.                                | [0, 0, 0]              | ❌       |
-| `door_offset`                | Float list | Amount of blocks to offset the interior door position.            | [0.0, 0.0, 0.0]              | ❌       |
-| `default_player_facing`                | Float | The rotation the player should face when entering the TARDIS.            | 0.0              | ❌       |
-| `name`                | [Component](https://misode.github.io/text-component/) | The name of the interior. Translatable components are recommended.                                | N/A                   | ✅       |
-| `unlocked_by_default` | Boolean                                               | Whether the interior is accessible from the initial interior selection screen.                              | False                 | ❌       |
-| `entry_sound`              | [Resource Location]                                     | Sound that plays on first entry to this interior.                                                                   | "dalekmod:tardis.first_enter.default"  | ❌       |
-| `conditions`      | [AddConditions](../add_conditions)                    | Conditions for this interior to be added.                                                         | (none)                | ❌       |
+| Property                | Type                                                  | Description                                                                                      | Default                                                | Required |
+| ----------------------- | ----------------------------------------------------- | ------------------------------------------------------------------------------------------------ | ------------------------------------------------------ | -------- |
+| `schematic`             | [Resource Location]                                   | The location of this [interior's schematic](#interior-schematic).                                | N/A                                                    | ✅       |
+| `preview_image`         | [Resource Location]                                   | The location of the preview image.                                                               | "dalekmod:textures/gui/interior_selection/missing.png" | ❌       |
+| `recipe`                | [Interior Recipe](#interior-recipe)                   | The list of blocks needed to build this interior.                                                | N/A                                                    | ✅       |
+| `offset`                | Integer list                                          | Amount of blocks to shift the interior placement. Used for aligning the interior with corridors. | [0, 0, 0]                                              | ❌       |
+| `door_offset`           | Float list                                            | Amount of blocks to offset the interior door position.                                           | [0.0, 0.0, 0.0]                                        | ❌       |
+| `default_player_facing` | Float                                                 | The rotation the player should face when entering the TARDIS.                                    | 0.0                                                    | ❌       |
+| `name`                  | [Component](https://misode.github.io/text-component/) | The name of the interior. Translatable components are recommended.                               | N/A                                                    | ✅       |
+| `unlocked_by_default`   | Boolean                                               | Whether the interior is accessible from the initial interior selection screen.                   | False                                                  | ❌       |
+| `entry_sound`           | [Resource Location]                                   | Sound that plays on first entry to this interior.                                                | "dalekmod:tardis.first_enter.default"                  | ❌       |
+| `conditions`            | [AddConditions](../add_conditions)                    | Conditions for this interior to be added.                                                        | (none)                                                 | ❌       |
+
 
 
 
